@@ -1,0 +1,6 @@
+{
+  "name": "DLX Esports",
+  "description": "DANGER LEGEND X ESPORTS (DLX) — Free Fire India community tournaments, Champion Rush live scoreboard, results, and team operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

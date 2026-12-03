@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">DLX Esports</string>
+    <string name="brand_full_name">DANGER LEGEND X ESPORTS</string>
+    <string name="brand_short_name">DLX</string>
+    <string name="brand_tagline">ONE TEAM. ONE DREAM. ONE LEGEND.</string>
+    <string name="brand_focus">Free Fire India Community Tournaments &amp; Team Operations</string>
+    <string name="demo_banner_label">PHASE 1 DEMO PREVIEW • SAMPLE DATA ONLY</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_tournaments">Events</string>
+    <string name="nav_scoreboard">Live</string>
+    <string name="nav_results">Results</string>
+    <string name="nav_more">DLX Hub</string>
+    <string name="cd_hero_banner">DANGER LEGEND X ESPORTS tournament arena banner</string>
+    <string name="cd_champion_trophy">DLX Esports championship trophy</string>
+    <string name="cd_back">Navigate back</string>
+</resources>
